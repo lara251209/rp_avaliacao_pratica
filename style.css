@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+header{
+    background-color: #102A43;
+    width: 150rem;
+    height: 3rem;
+
+ 
+ 
+   
+  
+}
+.h2zinho{
+    color: white;
+
+
+ 
+}
+
+.link{
+color: white;
+}
+#navbar{
+    list-style: none;
+    text-decoration: none;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    
+    gap: 2rem;
+    font-size: 16px;
+    padding-left: 10rem;
+}
+:hover.ul{
+    color:  #F5A623;
+}
+
+#inicio{
+    background-color: #163A5F;
+    width: 150rem;
+    height: 350px;
+}
+
