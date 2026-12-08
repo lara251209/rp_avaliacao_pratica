@@ -94,6 +94,7 @@ button{
     width: 7rem;
     height: 3rem;
     border-bottom: #F5A623;
+    
 }
 #Programacao{
 background-color: #F4F6F9;
@@ -101,7 +102,7 @@ width: 150rem;
 height: 350px;
 
 }
-.alecrim{
+.h2s{
     color:  #102A43;
     display: flex;
     padding-left: 20rem;
@@ -113,15 +114,5 @@ height: 350px;
     color:  #475569;
     font-size: 1rem;  
 }
-.h8{
-background-color: ;
-width: ;
-height: ;
-}
-.h11{
 
-}
-.h14{
-
-}
 
