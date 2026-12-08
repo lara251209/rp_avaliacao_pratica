@@ -6,7 +6,7 @@
 header{
     background-color: #102A43;
     width: 150rem;
-    height: 3rem;
+    height: 4rem;
 
  
  
@@ -29,12 +29,11 @@ color: white;
     display: flex; 
     align-items: center;
     justify-content: center;
-    
     gap: 2rem;
     font-size: 16px;
     padding-left: 10rem;
 }
-:hover.ul{
+:hover.link{
     color:  #F5A623;
 }
 
@@ -42,5 +41,50 @@ color: white;
     background-color: #163A5F;
     width: 150rem;
     height: 350px;
+}
+.h1zinho{
+    font-size: 3rem;
+    padding-left: 20rem;
+    color: white;
+    
+}
+ul{
+ padding-right:  83rem;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 2rem;
+ color:  #F5A623;
+ 
+}
+.texto{
+    color:  #E2E8F0;
+    padding-left: 20rem;
+}
+.uli{
+display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 12rem;
+ color:   #F5A623;
+ list-style: none;
+}
+.data{
+ color:  #E2E8F0;
+}
+.hora{
+ color:  #E2E8F0;
+}
+.lugar{
+ color:  #E2E8F0;
+}
+
+.div1{
+  display: flex;
+ align-items: center;
+ justify-content: center; 
+ gap: 10rem; 
+ padding-right:  78rem;
+ 
 }
 
